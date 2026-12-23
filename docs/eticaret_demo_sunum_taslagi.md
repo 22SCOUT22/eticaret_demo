@@ -1,0 +1,5 @@
+# izciSAN Sunum Akisi (10-15 Dakika)
+1. Giris ve Problem Tanimi (2 dk)
+2. Mimari ve Moduller: main.py + src/* (5 dk)
+3. Canli Demo: python main.py, filtre, satis ve hatali giris (3 dk)
+4. Kapanis, GitHub ve Karsilasilan Hatalar (2 dk)
