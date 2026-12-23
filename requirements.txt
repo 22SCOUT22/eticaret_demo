@@ -1,0 +1,1 @@
+# Ek harici kutuphane gerekmiyor; Python standart kutuphanesi kullaniliyor.

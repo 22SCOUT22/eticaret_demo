@@ -1,0 +1,5 @@
+urun_id,ad,alis_fiyati,satis_fiyati,stok,kritik_stok
+U001,Kablosuz Mouse,350.0,520.0,18,5
+U002,Mekanik Klavye,1100.0,1550.0,3,5
+U003,USB-C Hub,480.0,690.0,4,6
+U004,Webcam 1080p,900.0,1350.0,12,4
