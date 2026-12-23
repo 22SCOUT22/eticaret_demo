@@ -1,7 +1,28 @@
+# Python derleme ve onbellek dosyalari
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Sanal ortamlar
 .venv/
 venv/
+ENV/
+
+# Ortam degiskenleri ve gizli anahtarlar
 .env
+.env.*
+
+# IDE ve isletim sistemi dosyalari
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Dokuman derleme artiklari (PDF rapor ve sunum docs icinde tutulur)
 docs/*.aux
 docs/*.log
+docs/*.out
+docs/*.toc

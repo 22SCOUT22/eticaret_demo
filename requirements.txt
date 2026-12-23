@@ -1,1 +1,8 @@
-# Ek harici kutuphane gerekmiyor; Python standart kutuphanesi kullaniliyor.
+# eticaret_demo - Bagimlilik Listesi
+# Ders: Programlama 1 (2026-2027 Guz) - Yapay Zeka Operatorlugu
+# Ogrenci: Arda AKKUS (265815038)
+#
+# Bu proje harici pip paketi gerektirmez; Python 3.x standart kutuphanesi
+# (csv, pathlib) ile calisir.
+#
+# Opsiyonel gelistirme/test araclari (zorunlu degil):
